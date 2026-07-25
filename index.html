@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Millennium Web</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="ambient-glow glow-1"></div>
+    <div class="ambient-glow glow-2"></div>
+
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#home" class="logo-text">MILLENNIUM<span>WEB</span></a>
+
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#home" data-en="Home" data-ar="الرئيسية">Home</a></li>
+                    <li><a href="#services" data-en="Services" data-ar="خدماتنا">Services</a></li>
+                    <li><a href="#contact" data-en="Contact" data-ar="اتصل بنا">Contact</a></li>
+                </ul>
+            </nav>
+            
+            <div class="nav-actions">
+                <button id="langToggleBtn" class="toggle-btn" aria-label="Toggle Language">عربي</button>
+                <button id="themeToggleBtn" class="toggle-btn" aria-label="Toggle Theme">
+                    <span class="theme-icon">🌙</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <section id="home" class="hero-section">
+        <div class="container hero-content">
+            <span class="badge" data-en="Web Design & Development" data-ar="تصميم وتطوير المواقع">Web Design & Development</span>
+            <h1 class="hero-title">
+                <span data-en="We build websites that " data-ar="نحن نبني مواقع ">We build websites that </span>
+                <span class="text-gradient" data-en="work for you." data-ar="تعمل من أجلك.">work for you.</span>
+            </h1>
+            <p class="hero-subtitle" data-en="Simple, fast, and great-looking websites to help your business grow online." data-ar="مواقع بسيطة، سريعة، وذات مظهر رائع لمساعدة عملك على النمو على الإنترنت.">Simple, fast, and great-looking websites to help your business grow online.</p>
+            <div class="hero-actions">
+                <button class="btn btn-primary open-modal-btn" data-en="Contact Us" data-ar="تواصل معنا">Contact Us</button>
+                <a href="#services" class="btn btn-secondary" data-en="See What We Do" data-ar="شاهد ما نقوم به">See What We Do</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="services-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 data-en="What We Do" data-ar="ماذا نقدم">What We Do</h2>
+            </div>
+            
+            <div class="services-grid">
+                <div class="glass-card">
+                    <div class="card-icon">01</div>
+                    <h3 data-en="Websites" data-ar="مواقع إلكترونية">Websites</h3>
+                    <p data-en="We create standard, multi-page websites so your customers can find you easily." data-ar="نقوم بإنشاء مواقع قياسية متعددة الصفحات حتى يتمكن عملاؤك من العثور عليك بسهولة.">We create standard, multi-page websites so your customers can find you easily.</p>
+                </div>
+                <div class="glass-card">
+                    <div class="card-icon">02</div>
+                    <h3 data-en="Online Stores" data-ar="متاجر إلكترونية">Online Stores</h3>
+                    <p data-en="Want to sell online? We can build a simple and secure shop for your products." data-ar="هل تريد البيع عبر الإنترنت؟ يمكننا بناء متجر بسيط وآمن لمنتجاتك.">Want to sell online? We can build a simple and secure shop for your products.</p>
+                </div>
+                <div class="glass-card">
+                    <div class="card-icon">03</div>
+                    <h3 data-en="Updates & Fixes" data-ar="تحديثات وإصلاحات">Updates & Fixes</h3>
+                    <p data-en="Already have a site? We can fix bugs, make it faster, or give it a fresh new look." data-ar="لديك موقع بالفعل؟ يمكننا إصلاح الأخطاء، جعله أسرع، أو إعطائه مظهراً جديداً.">Already have a site? We can fix bugs, make it faster, or give it a fresh new look.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="glass-banner">
+                <h2 data-en="Let's start your project" data-ar="دعنا نبدأ مشروعك">Let's start your project</h2>
+                <p data-en="Send us a message and we'll get back to you today." data-ar="أرسل لنا رسالة وسنرد عليك اليوم.">Send us a message and we'll get back to you today.</p>
+                <button class="btn btn-primary btn-large open-modal-btn" data-en="Message Us" data-ar="راسلنا">Message Us</button>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <p data-en="© 2026 Millennium Web. All rights reserved." data-ar="© 2026 جميع الحقوق محفوظة لـ Millennium Web.">© 2026 Millennium Web. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <div id="contactModal" class="modal-backdrop">
+        <div class="modal-box glass-card">
+            <button class="modal-close-btn" id="closeModalBtn">&times;</button>
+            <h3 class="modal-title" data-en="Get in Touch" data-ar="تواصل معنا">Get in Touch</h3>
+            <p class="modal-subtitle" data-en="Choose how you want to reach us:" data-ar="اختر كيف تريد الوصول إلينا:">Choose how you want to reach us:</p>
+            
+            <div class="social-grid" id="socialGrid">
+                </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
