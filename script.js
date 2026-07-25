@@ -1,10 +1,10 @@
 // Social Links Config
 const socialConfig = {
     links: [
-        { name: "WhatsApp", url: "https://wa.me/1234567890", enabled: true },
-        { name: "Email", url: "mailto:contact@millenniumweb.com", enabled: true },
-        { name: "Facebook", url: "https://facebook.com/millenniumweb", enabled: true }
-    ]
+        { name: "Instagram", url: "https://instagram.com/millennium_web.official", enabled: true },
+        { name: "LinkedIn", url: "https://linkedin.com/in/yourhandle", enabled: false },
+        { name: "Email Us", url: "mailto:Millenniumweb78@gmail.com", enabled: true },   
+        { name: "Facebook", url: "https://www.facebook.com/profile.php?id=61592311416303", enabled: true }]
 };
 
 document.addEventListener("DOMContentLoaded", () => {
